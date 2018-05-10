@@ -1,2 +1,2 @@
 # test
-## Getting started
+Getting started
